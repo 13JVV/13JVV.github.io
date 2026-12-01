@@ -128,11 +128,11 @@
     .svc .go i { font-size: 10.5px; margin-left: 3px; }
     .svc-extra { display: block; margin-top: 8px; font-size: 12.5px; font-weight: 700; text-align: center; }
 
-    .award-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-    .award-pair figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 16px; text-align: center; }
-    .award-pair img { display: block; margin: 0 auto; width: auto; max-width: 100%; height: 520px; object-fit: contain; border-radius: 8px; }
-    .award-pair figcaption { margin-top: 12px; font-size: 14px; color: var(--ink-2); line-height: 1.55; }
-    .award-pair figcaption b { color: var(--wine); display: block; font-size: 15px; }
+    .award-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .award-grid figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 16px; text-align: center; }
+    .award-grid img { display: block; margin: 0 auto; width: auto; max-width: 100%; height: 390px; object-fit: contain; border-radius: 8px; }
+    .award-grid figcaption { margin-top: 12px; font-size: 14px; color: var(--ink-2); line-height: 1.55; }
+    .award-grid figcaption b { color: var(--wine); display: block; font-size: 15px; }
 
     .survey { display: grid; grid-template-columns: 1fr 1.1fr; gap: 22px; align-items: center; }
     .survey .txt p { margin: 0 0 10px; color: var(--ink-2); font-size: 15px; }
@@ -215,7 +215,7 @@
     }
     .oth-top .when { font: 500 11.5px/1 var(--mono); color: var(--ink-3); }
     .oth-top h3 { margin: 0; font-size: 15.5px; line-height: 1.4; }
-    .oth-top h3 .lead-tag { font-size: 11.5px; font-weight: 700; color: var(--wine); background: var(--pink); padding: 2px 7px; border-radius: 6px; margin-left: 6px; vertical-align: 2px; }
+    .oth-top h3 .lead-tag, .oth-top h3 .aw-tag { font-size: 11.5px; font-weight: 700; color: var(--wine); background: var(--pink); padding: 2px 7px; border-radius: 6px; margin-left: 6px; vertical-align: 2px; }
     .oth:hover .oth-top, .oth:focus-within .oth-top { border-color: var(--wine); background: var(--bg-soft); }
     .oth-pop {
       position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 20;
@@ -280,7 +280,7 @@
       .lead-grid { grid-template-columns: 1fr 1fr; }
       .principles { grid-template-columns: 1fr; }
       .oth-grid { grid-template-columns: repeat(2, 1fr); }
-      .award-pair img { height: 420px; }
+      .award-grid img { height: 320px; }
     }
     @media (max-width: 720px) {
       .hero { grid-template-columns: 1fr; gap: 28px; padding: 40px 0 36px; }
@@ -296,8 +296,8 @@
       .stat .lbl { font-size: 13px; }
       .stat-panel { padding: 18px 14px; border-radius: 18px; }
       .svc-grid { grid-template-columns: repeat(2, 1fr); }
-      .award-pair, .survey, .lead-grid { grid-template-columns: 1fr; }
-      .award-pair img { height: auto; max-height: 520px; }
+      .award-grid, .survey, .lead-grid { grid-template-columns: 1fr; }
+      .award-grid img { height: auto; max-height: 520px; }
       .pr { grid-template-columns: 1fr; padding: 22px 20px 18px; }
       .pr .metric { grid-column: 1; grid-row: auto; text-align: left; margin-top: 10px; }
       .pr .metric .k { margin-left: 0; max-width: none; }
@@ -384,9 +384,9 @@
         <span class="open"><span lang="ko">서비스 보기</span><span lang="en">Show</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></span>
       </button>
       <button class="stat" type="button" aria-expanded="false" aria-controls="panel-awards">
-        <div class="num"><span lang="ko">수상 2회</span><span lang="en">2 awards</span></div>
-        <div class="lbl"><span lang="ko">행정안전부 장관상, 인하대 사범대학장상</span><span lang="en">Minister of the Interior and Safety Award, Inha College of Education Dean's Award</span></div>
-        <span class="open"><span lang="ko">상장 보기</span><span lang="en">Show</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></span>
+        <div class="num"><span lang="ko">수상 3회</span><span lang="en">3 awards</span></div>
+        <div class="lbl"><span lang="ko">행정안전부 장관상, 사범대학장상, 공모전&nbsp;2등상</span><span lang="en">Minister of the Interior and Safety Award, Dean's Award, 2nd place in a Gemini contest</span></div>
+        <span class="open"><span lang="ko">수상 내역 보기</span><span lang="en">Show</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></span>
       </button>
       <button class="stat" type="button" aria-expanded="false" aria-controls="panel-survey">
         <div class="num">113<small lang="ko">명</small></div>
@@ -443,13 +443,13 @@
       </div>
     </div>
 
-    <!-- 02 수상 2회 -->
+    <!-- 02 수상 3회 -->
     <div class="stat-panel" id="panel-awards" hidden>
       <div class="panel-head">
-        <h3 lang="ko">상장 두 장</h3><h3 lang="en">Two award certificates</h3>
-        <p lang="ko">상장을 누르면 크게 볼 수 있습니다. 학번은 가렸습니다.</p><p lang="en">Click to enlarge. Student ID is masked.</p>
+        <h3 lang="ko">수상 세 건</h3><h3 lang="en">Three awards</h3>
+        <p lang="ko">누르면 크게 볼 수 있습니다. 상장의 학번은 가렸고, 세 번째는 수상작 화면입니다.</p><p lang="en">Click to enlarge. Student ID is masked on the certificates; the third image is the winning site.</p>
       </div>
-      <div class="award-pair">
+      <div class="award-grid">
         <figure>
           <img src="assets/proof/award-crowdsense.jpg" alt="제4회 재난안전데이터 활용 창업경진대회 최우수상 상장" data-zoom width="659" height="900" />
           <figcaption lang="ko"><b>최우수상 (행정안전부 장관상)</b>제4회 재난안전데이터 활용 창업경진대회 · 2026.07.27 · CrowdSense</figcaption>
@@ -459,6 +459,11 @@
           <img src="assets/proof/award-hackathon.jpg" alt="2026 INHA AX-EDU HACKATHON 우수상 상장" data-zoom width="618" height="900" />
           <figcaption lang="ko"><b>우수상 (인하대학교 사범대학장상)</b>2026 INHA AX-EDU HACKATHON · 2026.11.14 · 징검다리</figcaption>
           <figcaption lang="en"><b>Excellence Award (Dean's Award, Inha College of Education)</b>2026 INHA AX-EDU Hackathon · Nov 2026 · Jinggeomdari</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/shots/campus-01-home.webp" alt="캠퍼스 민원실 첫 화면" data-zoom width="1000" height="1146" />
+          <figcaption lang="ko"><b>2등상</b>with Gemini 2026 대학생 아이디어 공모전 · 2026.11 · 캠퍼스 민원실</figcaption>
+          <figcaption lang="en"><b>2nd Place</b>with Gemini 2026 University Student Idea Contest · Nov 2026 · Campus Minwonsil</figcaption>
         </figure>
       </div>
     </div>
@@ -677,6 +682,15 @@
         <p class="sec-desc" lang="en">Hover for a short note and link.</p>
       </div>
       <div class="oth-grid reveal">
+        <div class="oth" tabindex="0">
+          <div class="oth-top"><span class="when">2026.11</span><h3><span lang="ko">캠퍼스 민원실</span><span lang="en">Campus Minwonsil</span><span class="aw-tag" lang="ko">2등상</span><span class="aw-tag" lang="en">2nd place</span></h3></div>
+          <div class="oth-pop">
+            <p lang="ko"><span class="u">대학생활 고민을 민원 창구처럼 접수하면</span> <span class="u">Gemini가 공문서 형태의 결과서로 처리하는 웹사이트를</span> <span class="u">혼자 기획해 Gemini Canvas로 만들었습니다.</span></p>
+            <p lang="en">Planned solo and built with Gemini Canvas: students file campus worries at a civil-service-style counter and Gemini returns an official-looking result document.</p>
+            <span class="muted" lang="ko">with Gemini 2026 대학생 아이디어 공모전 2등상</span>
+            <span class="muted" lang="en">2nd place, with Gemini 2026 University Student Idea Contest</span>
+          </div>
+        </div>
         <div class="oth" tabindex="0">
           <div class="oth-top"><span class="when">2026.10</span><h3><span lang="ko">빅콘테스트 AI데이터활용 캡스톤</span><span lang="en">BigContest AI Data Capstone</span><span class="lead-tag" lang="ko">팀장</span><span class="lead-tag" lang="en">Lead</span></h3></div>
           <div class="oth-pop">
