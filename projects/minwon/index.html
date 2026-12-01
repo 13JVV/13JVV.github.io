@@ -35,6 +35,13 @@
     .stage p { margin: 0; font-size: 13.5px; color: var(--ink-3); line-height: 1.6; }
     .stage .cnt { display: inline-block; margin-top: 10px; font-size: 12.5px; font-weight: 800; color: var(--wine); background: var(--pink); padding: 3px 8px; border-radius: 6px; }
 
+    /* 실제 화면 */
+    .scr-h { display: flex; align-items: center; gap: 10px; font-size: 17px; letter-spacing: -.3px; margin: 30px 0 12px; }
+    .scr-h:first-of-type { margin-top: 6px; }
+    .scr-h b { font-size: 20px; font-weight: 800; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .scr-h span { font-size: 11.5px; font-weight: 800; color: var(--wine); background: var(--pink); padding: 4px 8px; border-radius: 6px; }
+    #screens .grid2 { gap: 18px; }
+
     @media (max-width: 960px) {
       .win-grid { grid-template-columns: 1fr; }
       .stages { grid-template-columns: 1fr 1fr; }
@@ -82,6 +89,7 @@
       <div class="cta">
         <a class="btn primary" href="https://share.gemini.google/yd82ASSIT7q5" target="_blank" rel="noopener">사이트 열기 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
         <a class="btn" href="#try"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i>창구별로 써 보기</a>
+        <a class="btn" href="#screens"><i class="fa-regular fa-images" aria-hidden="true"></i>실제 화면 보기</a>
       </div>
 
       <div class="shots wide">
@@ -127,6 +135,28 @@
           </div>
         </div>
         <p class="demo-foot">각 창구의 ‘예시로 바로 보기’를 누르면 Gemini를 부르지 않고 미리 만든 결과로 끝까지 볼 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="screens">
+      <div class="sec-head reveal"><p class="sec-kicker">Screens</p><h2 class="sec-title">창구별 실제 화면</h2>
+        <p class="sec-desc">수상작 공유 링크에서 ‘예시로 바로 보기’로 연 화면입니다. 이름, 학번, 과제는 모두 예시 데이터이고, 사진을 누르면 크게 볼 수 있습니다.</p></div>
+      <h3 class="scr-h reveal"><b>2번</b> 팀플 분쟁 조정 창구 <span>대표 기능</span></h3>
+      <div class="grid2 reveal">
+        <figure class="fig"><img src="../../assets/img/shots/minwon-03-team-result.webp" alt="팀플 분담 조정 결과서: Gemini 초안 배정, 공정 지수 70점" data-zoom width="1168" height="765" loading="lazy" /><figcaption>① Gemini가 과제 공지를 할 일 12건으로 쪼개 초안을 배정합니다. 공정 지수 70점, 화요일이 바쁜 팀원의 화요일 마감 카드에는 경고가 붙습니다.</figcaption></figure>
+        <figure class="fig"><img src="../../assets/img/shots/minwon-04-team-rebalanced.webp" alt="Gemini 재조정 후 공정 지수 92점과 공정 도장" data-zoom width="1168" height="765" loading="lazy" /><figcaption>② ‘Gemini에게 재조정 요청’ 뒤 카드가 옮겨지고 공정 지수가 92점이 되어 공정 도장이 찍힙니다. 85점을 넘어야 계약서를 만들 수 있습니다.</figcaption></figure>
+        <figure class="fig"><img src="../../assets/img/shots/minwon-05-team-contract.webp" alt="팀플 공정 계약서: 팀원 서명과 체결 도장" data-zoom width="1168" height="765" loading="lazy" /><figcaption>③ 팀플 공정 계약서. 역할, 운영 규칙, 마일스톤 일정 아래에 팀원 전원이 서명하면 체결 도장이 찍힙니다.</figcaption></figure>
+        <figure class="fig"><img src="../../assets/img/shots/minwon-06-team-share.webp" alt="공유 화면: 계약 체결 카드와 단톡방 메시지" data-zoom width="1168" height="765" loading="lazy" /><figcaption>④ 공유 화면. 계약 카드와 단톡방에 바로 붙일 메시지를 만들어 줍니다.</figcaption></figure>
+      </div>
+      <h3 class="scr-h reveal"><b>1번</b> 교수님 메일 창구</h3>
+      <div class="grid2 reveal">
+        <figure class="fig"><img src="../../assets/img/shots/minwon-07-mail-redpen.webp" alt="교수님 시점 빨간펜 첨삭과 첫인상 점수 32점에서 94점" data-zoom width="1168" height="765" loading="lazy" /><figcaption>교수님 시점 리허설. 원문에 빨간펜 메모 6건이 붙고, 첫인상 점수가 항목별로 32점에서 94점으로 바뀝니다.</figcaption></figure>
+        <figure class="fig"><img src="../../assets/img/shots/minwon-08-mail-fixed.webp" alt="고친 메일: 제목과 본문, 공손함 다이얼, 교수님 예상 답장" data-zoom width="1168" height="765" loading="lazy" /><figcaption>고친 메일. 제목에 과목, 날짜, 학번이 들어가고, 공손함 다이얼로 말투를 바꾸거나 교수님 예상 답장을 비교할 수 있습니다.</figcaption></figure>
+      </div>
+      <h3 class="scr-h reveal"><b>3번</b> 시험 긴급 창구</h3>
+      <div class="grid2 reveal">
+        <figure class="fig"><img src="../../assets/img/shots/minwon-10-exam-intake.webp" alt="시험 긴급 창구 접수: 남은 시간 타이머와 챕터별 자신감" data-zoom width="1168" height="765" loading="lazy" /><figcaption>접수 화면. 시험까지 남은 시간이 흐르고, 목차와 교수님 강조 내용, 챕터별 자신감을 넣습니다.</figcaption></figure>
+        <figure class="fig"><img src="../../assets/img/shots/minwon-09-exam-result.webp" alt="긴급 학습 계획 결과서: 범위 커버율 86%, 수면 5시간, 시간표" data-zoom width="1168" height="765" loading="lazy" /><figcaption>결과서. 챕터별 우선순위와 오늘 밤 타임라인이 나오고, 수면 5시간일 때 범위 커버율은 86%입니다.</figcaption></figure>
       </div>
     </section>
 
