@@ -22,6 +22,7 @@
 | **반갑꼬리** | 반려동물 동반여행 출입 조건 판별 앱 | 프론트엔드, 기능 · DB 설계, 배포 | App Store 출시 · 관광데이터 활용 공모전 출품 | [소개](https://github.com/13JVV/bangapkkori-overview) · [App Store](https://apps.apple.com/kr/app/%EB%B0%98%EA%B0%91%EA%BC%AC%EB%A6%AC/id6810158091) · [사례](https://13jvv.github.io/projects/pet/) |
 | **사회적 고립 예방 AI 에이전트** | 통신 · 카드 집계 데이터로 고립 위험을 찾고 복지 인력 배분을 제안하는 AI 에이전트 | 팀장 (4인) | 2026 빅콘테스트 AI데이터활용 분야 출품 | [소개](https://github.com/13JVV/capstone-overview) |
 | **정책 판정관 J-Verdict** | 정책 효과를 스스로 검증 · 판정하는 인과추론 AI Agent | 기획 · 개발 (개인) | 제주 AI·빅데이터 AI Agent 챌린지 출품 | [저장소](https://github.com/13JVV/jverdict) · [데모](https://jverdict.streamlit.app) · [사례](https://13jvv.github.io/projects/jverdict/) |
+| **캠퍼스 민원실** | 대학생활 고민을 민원 창구처럼 접수하면 Gemini가 결과서로 처리하는 웹사이트 | 기획 · 명세 작성 · 제작 (개인) | with Gemini 아이디어 공모전 2등 | [사이트](https://share.gemini.google/yd82ASSIT7q5) · [사례](https://13jvv.github.io/projects/minwon/) |
 | **생성형 AI 구독 모델 분석** | 사용자가 구독에서 무엇을 중요하게 보는지 측정한 선택 실험 | 팀장, 설문 설계 (4인) | 유효 응답 113명, 전문성 중요도 26.4%로 1위 | [사례](https://13jvv.github.io/projects/subscription/) |
 
 프로젝트 페이지마다 **직접 써 보기** 공간이 있습니다. CrowdSense 실시간 관제 화면, It's me 명함 QR 받기, 반갑꼬리 출입 조건 판별, 구독 선택 확률 시뮬레이터, J-Verdict 판정 비교를 사이트 안에서 바로 해 볼 수 있습니다.

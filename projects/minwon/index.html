@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>캠퍼스 민원실 | 신재우</title>
+  <meta name="description" content="캠퍼스 민원실: 대학생활 고민을 민원 창구처럼 접수하면 Gemini가 공문서 형태의 결과서로 처리하는 웹사이트. with Gemini 아이디어 공모전 2등." />
+  <meta property="og:title" content="캠퍼스 민원실 | 신재우 포트폴리오" />
+  <meta property="og:image" content="https://13jvv.github.io/assets/img/shots/minwon-01-home.webp" />
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="../../assets/base.css" />
+  <link rel="stylesheet" href="../../assets/case.css" />
+  <style>
+    /* 직접 써 보기: 창구 세 개 */
+    .win-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .win { display: flex; flex-direction: column; gap: 8px; border: 1px solid var(--line); border-radius: 18px; background: #fff; padding: 18px 18px 16px; }
+    .win-no { display: flex; align-items: baseline; gap: 10px; }
+    .win-no b { font-size: 30px; font-weight: 800; letter-spacing: -1px; line-height: 1; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .win-no span { font-size: 16.5px; font-weight: 800; letter-spacing: -.3px; }
+    .win p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+    .win .todo { font-size: 14px; color: var(--ink-2); background: var(--peach); border-radius: 10px; padding: 10px 12px; margin-top: auto; line-height: 1.6; }
+    .win .todo em { font-style: normal; display: block; font-size: 12px; font-weight: 800; color: var(--orange); margin-bottom: 2px; }
+    .win.main { border-color: var(--wine); box-shadow: 0 14px 30px -22px rgba(142, 31, 43, .6); }
+    .win .badge { align-self: flex-start; font-size: 11.5px; font-weight: 800; color: var(--wine); background: var(--pink); padding: 4px 8px; border-radius: 6px; }
+
+    /* 수정 요청 단계 */
+    .stages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; counter-reset: stg; }
+    .stage { counter-increment: stg; border: 1px solid var(--line); border-radius: 16px; background: #fff; padding: 16px 16px 14px; }
+    .stage .k { font: 700 12px/1 var(--mono); color: var(--orange); }
+    .stage .k::before { content: "0" counter(stg) " "; color: var(--wine); }
+    .stage h3 { font-size: 15.5px; margin: 8px 0 6px; letter-spacing: -.2px; line-height: 1.45; }
+    .stage p { margin: 0; font-size: 13.5px; color: var(--ink-3); line-height: 1.6; }
+    .stage .cnt { display: inline-block; margin-top: 10px; font-size: 12.5px; font-weight: 800; color: var(--wine); background: var(--pink); padding: 3px 8px; border-radius: 6px; }
+
+    @media (max-width: 960px) {
+      .win-grid { grid-template-columns: 1fr; }
+      .stages { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 720px) {
+      .stages { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body class="case-page">
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="../../">
+        <span class="logo" aria-hidden="true">JW</span>신재우
+        <span class="role">서비스 기획</span>
+      </a>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="../../#how">일하는 방식</a>
+          <a href="../../#projects">프로젝트</a>
+          <a href="../../#more" class="active">그 밖의 활동</a>
+          <a href="../../#contact">연락</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <a class="back" href="../../#more"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>그 밖의 활동</a>
+
+    <header class="case-hero">
+      <p class="case-kicker">Project · Gemini로 만든 AI 웹사이트</p>
+      <h1>캠퍼스 민원실</h1>
+      <p class="lede">
+        <span class="s"><span class="u">교수님 메일, 팀플 분담, 시험 전날 계획처럼</span> <span class="u">묻기 애매한 대학생활 고민을 민원 창구처럼 접수하면,</span></span>
+        <span class="s"><span class="u">Gemini가 처리해 바로 쓸 수 있는</span> <span class="u">공문서 형태의 결과서로 돌려주는 웹사이트입니다.</span></span>
+      </p>
+      <p class="award-line"><i class="fa-solid fa-award" aria-hidden="true"></i>with Gemini 아이디어 공모전 2등 (울산대 Team_Gemini 주최, Canvas 웹사이트 부문)</p>
+      <div class="chips">
+        <span class="chip role">기획, 명세 작성, 제작 (개인)</span>
+        <span class="chip">2026.11</span>
+        <span class="chip">Gemini Canvas</span><span class="chip">Gemini API</span><span class="chip">React</span>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="https://share.gemini.google/yd82ASSIT7q5" target="_blank" rel="noopener">사이트 열기 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <a class="btn" href="#try"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i>창구별로 써 보기</a>
+      </div>
+
+      <div class="shots wide">
+        <figure><img src="../../assets/img/shots/minwon-01-home.webp" alt="캠퍼스 민원실 첫 화면: 번호표 발급기와 창구 세 개" data-zoom width="1140" height="762" /><figcaption>수상작 첫 화면 (Gemini 공유 링크 최종본). 사진을 누르면 크게 볼 수 있습니다.</figcaption></figure>
+      </div>
+
+      <div class="facts">
+        <div class="fact"><div class="n">3<small>개 창구</small></div><div class="l">교수님 메일, 팀플 분쟁 조정, 시험 긴급</div></div>
+        <div class="fact"><div class="n">753<small>줄</small></div><div class="l">Canvas가 이 문서 하나로 만들 수 있게 쓴 기획 명세</div></div>
+        <div class="fact"><div class="n">19<small>건</small></div><div class="l">직접 써 보고 정리한 수정 요청, 4단계 우선순위</div></div>
+        <div class="fact"><div class="n">4<small>단계</small></div><div class="l">모든 창구가 같은 접수, 처리 중, 결과서, 공유 흐름</div></div>
+      </div>
+    </header>
+
+    <!-- 직접 써 보기 -->
+    <section class="sec" id="try">
+      <div class="demo reveal">
+        <div class="demo-head">
+          <div>
+            <span class="tag"><i class="fa-solid fa-play" aria-hidden="true"></i>LIVE · TRY IT</span>
+            <h2>번호표를 뽑고 창구에 민원을 넣어 보세요</h2>
+            <p>공모전에 제출한 사이트가 Gemini 공유 링크로 열려 있습니다. 입력한 내용은 저장되지 않습니다.</p>
+          </div>
+          <a class="btn sm" href="https://share.gemini.google/yd82ASSIT7q5" target="_blank" rel="noopener">사이트 열기 <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="win-grid">
+          <div class="win">
+            <div class="win-no"><b>1번</b><span>교수님 메일 창구</span></div>
+            <p>대충 쓴 메일을 교수님 입장에서 빨간펜으로 첨삭하고 점수를 매깁니다.</p>
+            <p class="todo"><em>여기서 해 볼 것</em>공손함 다이얼을 돌려 세 가지 말투를 비교하고, 고치기 전과 후에 받을 법한 교수님 답장을 나란히 보세요.</p>
+          </div>
+          <div class="win main">
+            <span class="badge">대표 기능</span>
+            <div class="win-no"><b>2번</b><span>팀플 분쟁 조정 창구</span></div>
+            <p>과제 공지를 할 일 카드로 쪼개고 노력 점수와 마감일을 붙입니다.</p>
+            <p class="todo"><em>여기서 해 볼 것</em>카드를 팀원에게 옮겨 저울과 공정 지수가 바뀌는 걸 보고, 85를 넘기면 팀플 계약서에 서명해 보세요.</p>
+          </div>
+          <div class="win">
+            <div class="win-no"><b>3번</b><span>시험 긴급 창구</span></div>
+            <p>남은 시간과 시험 범위로 정독, 훑어보기, 포기 후보를 나누고 시간표를 짭니다.</p>
+            <p class="todo"><em>여기서 해 볼 것</em>수면 시간을 바꿔 시간표와 범위 커버율이 그 자리에서 다시 계산되는 걸 보세요.</p>
+          </div>
+        </div>
+        <p class="demo-foot">각 창구의 ‘예시로 바로 보기’를 누르면 Gemini를 부르지 않고 미리 만든 결과로 끝까지 볼 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="problem">
+      <div class="sec-head reveal"><p class="sec-kicker">Problem</p><h2 class="sec-title">혼자 끙끙대기엔 사소하고, 상담하기엔 민망한 고민</h2></div>
+      <dl class="pdr reveal">
+        <dt>현재</dt>
+        <dd><span class="s"><span class="u">교수님께 보낼 메일 한 통을 30분씩 고치고,</span> <span class="u">팀플 역할을 나누다 단톡방 분위기가 싸해지고,</span></span><span class="s"><span class="u">시험 전날 밤에는 어디부터 봐야 할지 몰라 시간만 보냅니다.</span></span></dd>
+        <dt>빈칸</dt>
+        <dd><span class="s"><span class="u">채팅창에 물으면 답은 나오지만,</span> <span class="u">긴 답을 읽고 내 상황에 맞게 옮기는 일은 다시 사용자 몫입니다.</span></span></dd>
+        <dt>방향</dt>
+        <dd><span class="s"><span class="u">Gemini가 사이트 안에서 직접 일하고,</span> <span class="u">사용자는 그 결과를 옮기고 돌리고 조절하며</span> <span class="u">자기 상황에 맞게 다듬는 구조로 정했습니다.</span></span><span class="s"><span class="u">구청 민원실 공문서에 사소하지만 절실한 고민이 담기는 대비로</span> <span class="u">재미를 주고, 결과는 바로 써먹을 수 있게 했습니다.</span></span></dd>
+      </dl>
+    </section>
+
+    <section class="sec" id="planning">
+      <div class="sec-head reveal"><p class="sec-kicker">Planning</p><h2 class="sec-title">기획안을 ‘AI가 그대로 만들 수 있는 명세’로 썼습니다</h2>
+        <p class="sec-desc">Gemini Canvas가 기획안 하나만 보고 사이트 전체를 만들 수 있도록, 해석할 여지를 줄이는 데 공을 들였습니다.</p></div>
+      <div class="grid3 reveal">
+        <div class="card"><span class="tag">SCREEN</span><h3>화면과 문구를 그대로</h3><p>창구마다 접수, 처리 중, 결과서, 공유 네 단계의 화면 구성과 실제 문구, 색상과 서체 토큰까지 적었습니다.</p></div>
+        <div class="card"><span class="tag">DATA</span><h3>샘플 데이터와 검산값</h3><p>예시 모드에 쓸 데이터와 함께, 계산이 맞는지 확인할 기대값(공정 지수 70점에서 92점 등)을 넣었습니다.</p></div>
+        <div class="card"><span class="tag">SCOPE</span><h3>범위 밖과 점검표</h3><p>로그인, 저장, 실제 메일 발송은 만들지 않는다고 못 박고, 마지막에 완성 점검표로 스스로 확인하게 했습니다.</p></div>
+      </div>
+      <p class="prose reveal" style="margin-top:18px"><span class="s"><span class="u">구현 순서는 공통 틀과 홈, 2번, 1번, 3번 창구로 정했습니다.</span> <span class="u">시간이 모자라도 대표 기능인 팀플 창구가 가장 완성도 높게 남도록 한 선택입니다.</span></span></p>
+    </section>
+
+    <section class="sec" id="decisions">
+      <div class="sec-head reveal"><p class="sec-kicker">Decisions</p><h2 class="sec-title">AI가 맡을 일과 화면이 맡을 일을 나눴습니다</h2></div>
+      <div class="decisions reveal">
+        <div class="dc">
+          <h3>Gemini는 판단하고, 계산은 화면이 하게 했습니다</h3>
+          <p><span class="s"><span class="u">메일 첨삭, 할 일 쪼개기, 공정한 재조정 제안, 챕터별 중요도 판단은 Gemini가 맡고,</span> <span class="u">공정 지수와 시간표, 범위 커버율은 화면이 바로 계산합니다.</span></span><span class="s"><span class="u">그래서 카드를 옮기거나 수면 시간을 바꿀 때 기다림 없이 결과가 바뀝니다.</span></span></p>
+          <p class="ev"><b>공정 지수</b> 100 − 130 × (팀원 점수 표준편차 ÷ 평균), 예시 배정 70점 → Gemini 재조정 후 92점, 85점 이상일 때만 계약서 작성</p>
+        </div>
+        <div class="dc">
+          <h3>AI 응답이 흔들려도 흐름은 멈추지 않게 했습니다</h3>
+          <p><span class="s"><span class="u">Gemini 응답은 정해진 JSON 형식으로만 받아 카드, 첨삭, 시간표로 바로 그렸습니다.</span></span><span class="s"><span class="u">호출이 실패하면 예시 데이터로 끝까지 진행하고,</span> <span class="u">‘예시로 바로 보기’로 처음부터 결과를 볼 수도 있게 했습니다.</span></span></p>
+          <p class="ev"><b>방어</b> 4xx 응답은 재시도하지 않음, 10초 넘게 응답이 없으면 예시 버튼 표시, 빠진 필드만 예시 값으로 채움</p>
+        </div>
+        <div class="dc">
+          <h3>첫 결과물을 직접 써 보고, 수정 요청 19건에 우선순위를 매겼습니다</h3>
+          <p><span class="s"><span class="u">Canvas가 만든 첫 버전을 창구마다 끝까지 눌러 보며 문제를 모았고,</span> <span class="u">흐름이 멈추는 버그부터 고치도록 순서를 정해 요청했습니다.</span></span></p>
+          <p class="ev"><b>예시</b> 처리 중 로그가 끝나지 않아 결과서로 못 넘어감, 창구를 떠난 뒤 도착한 응답이 다른 창구를 넘겨 버림 → 요청 번호를 두고 지난 응답은 무시</p>
+        </div>
+        <div class="dc">
+          <h3>보이는 약속과 실제 동작을 맞췄습니다</h3>
+          <p><span class="s"><span class="u">공유 화면의 ‘링크 복사’는 Canvas 내부 주소라 다른 사람이 열 수 없어서 지웠고,</span> <span class="u">공유 카드에 있던 가짜 주소도 ‘Gemini가 처리함’으로 바꿨습니다.</span></span><span class="s"><span class="u">미리 만든 예시 결과가 실패처럼 보이지 않도록</span> <span class="u">작은 ‘예시 결과’ 배지와 한 줄 안내로 바꿨습니다.</span></span></p>
+        </div>
+        <div class="dc">
+          <h3>밤을 새우는 것보다 5시간 자는 쪽이 낫다는 메시지를 계산식에 넣었습니다</h3>
+          <p><span class="s"><span class="u">시험 창구는 수면 시간에 따라 공부 효율을 다르게 계산합니다.</span> <span class="u">덜 잘수록 공부 시간은 늘지만 효율이 떨어지도록 설계했습니다.</span></span></p>
+          <p class="ev"><b>예시 데이터 기준</b> 시험까지 26시간일 때 범위 커버율: 5시간 수면 86%, 4시간 83%, 3시간 77%</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="iterate">
+      <div class="sec-head reveal"><p class="sec-kicker">Iteration</p><h2 class="sec-title">수정 요청 19건을 네 단계로 묶었습니다</h2>
+        <p class="sec-desc">한 번에 다 고치게 하지 않고, 앞 단계가 끝난 뒤 다음 단계를 요청했습니다.</p></div>
+      <div class="stages reveal">
+        <div class="stage"><span class="k">MUST</span><h3>흐름이 멈추는 버그</h3><p>로그가 끝나지 않는 문제, 1분 넘게 갇히는 문제, 응답 형식이 조금만 달라도 깨지는 문제</p><span class="cnt">6건</span></div>
+        <div class="stage"><span class="k">SCORE</span><h3>평가에 바로 보이는 내용</h3><p>예시 결과 표시, 결과서의 ‘처리 담당: Gemini’ 표기, 날짜 오류, 공유 문구</p><span class="cnt">5건</span></div>
+        <div class="stage"><span class="k">UI</span><h3>화면 다듬기</h3><p>모바일 버튼, 첫 화면 버튼 위치, 계약 체결 장면, 빨강은 도장과 빨간펜에만</p><span class="cnt">6건</span></div>
+        <div class="stage"><span class="k">EXTRA</span><h3>시간이 남으면</h3><p>작은 문구 정리, 강의자료 올리기 화면</p><span class="cnt">2건</span></div>
+      </div>
+    </section>
+
+    <section class="sec" id="ai">
+      <div class="sec-head reveal"><p class="sec-kicker">AI Tools</p><h2 class="sec-title">사용한 Gemini 기능</h2></div>
+      <div class="grid3 reveal">
+        <div class="card"><span class="tag">CANVAS</span><h3>Gemini Canvas</h3><p>기획안을 첨부해 사이트 전체를 만들고, 대화와 화면 선택 수정으로 버튼, 문구, 애니메이션을 하나씩 다듬은 뒤 공유 링크로 공개했습니다.</p></div>
+        <div class="card"><span class="tag">API</span><h3>사이트 안의 Gemini API</h3><p>첨삭, 할 일 카드, 재조정 제안, 챕터 중요도를 Gemini가 실제로 처리하고, 응답은 JSON 스키마로 받아 화면 요소로 바로 그립니다.</p></div>
+        <div class="card"><span class="tag">APP</span><h3>Mac용 Gemini 앱</h3><p>Mac용 Gemini 앱의 자동 모드로 제작했습니다.</p></div>
+      </div>
+      <p class="note reveal" style="margin-top:18px"><b>범위</b> 회원가입, 데이터 저장, 실제 메일 발송은 만들지 않았습니다. 사용자 효과를 측정한 결과는 이 기록에서 주장하지 않습니다.</p>
+    </section>
+
+    <section class="sec" id="others">
+      <div class="sec-head reveal"><p class="sec-kicker">More projects</p><h2 class="sec-title">다른 프로젝트</h2></div>
+      <div class="others reveal">
+        <a class="other" href="../crowdsense/"><img src="../../assets/img/icons/crowdsense.svg" alt="" /><b>CrowdSense</b><span>AI 인파안전 관제, 행정안전부 장관상</span></a>
+        <a class="other" href="../jinggeomdari/"><img src="../../assets/img/icons/jinggeomdari.svg" alt="" /><b>징검다리</b><span>AI 교사 지원, 해커톤 우수상</span></a>
+        <a class="other" href="../itsme/"><img src="../../assets/img/icons/itsme.webp" alt="" /><b>It's me</b><span>디지털 명함 앱</span></a>
+        <a class="other" href="../pet/"><img src="../../assets/img/icons/pet.webp" alt="" /><b>반갑꼬리</b><span>반려동물 동반여행 앱</span></a>
+        <a class="other" href="../jverdict/"><img src="../../assets/img/icons/jverdict.svg" alt="" /><b>J-Verdict</b><span>정책 효과 판정 AI Agent</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 신재우 · <a href="../../">13jvv.github.io</a></footer>
+  <script src="../../assets/site.js"></script>
+</body>
+</html>
